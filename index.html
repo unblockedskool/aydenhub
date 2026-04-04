@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Unblocked Games</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f2f2f2; margin: 0; padding: 0; }
+    header { background: #4CAF50; color: white; padding: 20px; text-align: center; }
+    .game-list { display: flex; flex-wrap: wrap; justify-content: center; margin: 20px; }
+    .game-card { background: white; margin: 10px; padding: 15px; border-radius: 10px; width: 200px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    .game-card button { margin-top: 10px; padding: 10px; width: 100%; border: none; border-radius: 5px; background: #4CAF50; color: white; cursor: pointer; font-size: 16px; }
+    .game-card button:hover { background: #45a049; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Unblocked Games Site</h1>
+    <p>Click a game to play fullscreen!</p>
+  </header>
+
+  <div class="game-list">
+    <div class="game-card">
+      <h3>Game 1</h3>
+      <button onclick="window.open('fullscreen.html?game=1', '_blank')">Play Fullscreen</button>
+    </div>
+    <div class="game-card">
+      <h3>Game 2</h3>
+      <button onclick="window.open('fullscreen.html?game=2', '_blank')">Play Fullscreen</button>
+    </div>
+    <div class="game-card">
+      <h3>Game 3</h3>
+      <button onclick="window.open('fullscreen.html?game=3', '_blank')">Play Fullscreen</button>
+    </div>
+  </div>
+</body>
+</html>
